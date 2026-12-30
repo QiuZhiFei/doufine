@@ -7,7 +7,7 @@
 module.exports = {
     data: function() {
         return {
-            name: "qiuzhifei"
+            name: "project-contributors"
         }
     }
 }
